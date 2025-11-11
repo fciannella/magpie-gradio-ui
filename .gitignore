@@ -1,0 +1,61 @@
+# Environment variables - NEVER commit these!
+.env
+.env.local
+.env.*.local
+
+# Directories to keep local only
+archived/
+docs/
+audio_data/
+utils/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# Gradio
+.gradio/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+app.log
+logs/
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.m4a
+temp_files/
+audio_files/
+uploaded_files/
+audio_data/
+
+# MongoDB dumps
+dump/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+output_*
+
