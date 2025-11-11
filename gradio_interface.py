@@ -1115,9 +1115,10 @@ def _save_recording(actor_name, emotion):
 async def suggest_guest_from_document(markdown_content: str) -> str:
     """Analyze document content and suggest a guest name using OpenAI."""
     try:
-        # Initialize OpenAI LLM
+        # Initialize OpenAI LLM with configurable endpoint and model
         llm = ChatOpenAI(
-            model="gpt-4o",
+            model=os.environ.get("OPENAI_MODEL", "gpt-4o"),
+            base_url=os.environ.get("OPENAI_BASE_URL"),  # Optional, defaults to OpenAI
             temperature=0,
             api_key=os.environ.get("OPENAI_API_KEY")
         )

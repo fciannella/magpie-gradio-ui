@@ -29,7 +29,11 @@ ACTOR_MONGO_COLLECTION=audio_prompts_a2flow
 
 # API Keys
 NGC_API_KEY=your_nvidia_ngc_api_key
+
+# OpenAI Configuration
 OPENAI_API_KEY=your_openai_api_key
+OPENAI_MODEL=gpt-4o
+# OPENAI_BASE_URL=https://api.openai.com/v1  # Optional: for Azure OpenAI or custom endpoints
 
 # Interface Settings
 ENABLE_GRADIO=true       # Enable Gradio Web UI
@@ -212,6 +216,8 @@ Visit `http://localhost:8020/docs` for interactive Swagger documentation with al
 | `ACTOR_MONGO_COLLECTION` | Voice collection name | `audio_prompts_a2flow` |
 | `NGC_API_KEY` | NVIDIA NGC API key | *required* |
 | `OPENAI_API_KEY` | OpenAI API key | *required* |
+| `OPENAI_MODEL` | OpenAI model to use | `gpt-4o` |
+| `OPENAI_BASE_URL` | Custom OpenAI endpoint (for Azure, etc.) | *(optional)* |
 
 ## 📦 Dependencies
 

@@ -29,7 +29,7 @@ mkdir -p /app/audio_files
 # Default values for environment variables if not set
 : "${ENABLE_GRADIO:=true}"  # Enable Magpie interface by default
 : "${ENABLE_FASTAPI:=true}"  # Enable FastAPI interface by default
-: "${GRADIO_PORT:=7861}"
+: "${GRADIO_PORT:=7860}"
 : "${FASTAPI_PORT:=8020}"
 
 # Function to check if a port is in use
@@ -93,7 +93,7 @@ if [ "${ENABLE_GRADIO}" = "true" ]; then
     echo -e "${GREEN}===========================================${NC}"
     echo ""
     
-    start_interface "gradio" "gradio /app/gradio_interface.py --demo-name=interface" ${GRADIO_PORT}
+    start_interface "gradio" "gradio /app/gradio_interface.py --demo-name=interface --server-name 0.0.0.0 --server-port 7860" ${GRADIO_PORT}
     
     if [ $? -eq 0 ]; then
         echo -e "${GREEN}✓ Magpie TTS Interface is running${NC}"
